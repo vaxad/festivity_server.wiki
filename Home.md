@@ -1,0 +1,5 @@
+-reg
+-auth
+-add post
+-get post
+-reviews
